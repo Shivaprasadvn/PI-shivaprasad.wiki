@@ -8,7 +8,14 @@ Fig 1. Drill Bits
 ## SOLUTUIONS or IDEAS
 |Sl No.|Electronic components|Mechanical components|Mechanisms|links|
 |------|---------------------|---------------------|----------|-----|
+|1||
+
+## Advantages:-
+* Helps reduce time
+* Accuracy in bit dispenser and collection
+* Effective management
+* Saves manpower cost in one time investment
 
 
-Reference:-
+## Reference:-
 1.https://www.homestratosphere.com/types-of-drill-bits/
