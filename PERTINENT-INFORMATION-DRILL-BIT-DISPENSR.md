@@ -8,7 +8,7 @@ Fig 1. Drill Bits
 ## SOLUTUIONS or IDEAS
 |Sl No.|Electronic components|Mechanical components|Mechanisms|links|
 |------|---------------------|---------------------|----------|-----|
-|1||
+|1|Keypad, IR sensors,servo motor,Bread board,|Lazy tong,Acrylic sheets,wooden sticks| Lazy tong expansion and compression is used to automate the rack of bits| ![](https://i.ytimg.com/vi/jYDGrdqYAAM/maxresdefault.jpg) Fig 2. Lazy tong|
 
 ## Advantages:-
 * Helps reduce time
@@ -19,3 +19,5 @@ Fig 1. Drill Bits
 
 ## Reference:-
 1.https://www.homestratosphere.com/types-of-drill-bits/
+
+2.https://i.ytimg.com/vi/jYDGrdqYAAM/maxresdefault.jpg
